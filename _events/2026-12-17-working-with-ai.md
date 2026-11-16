@@ -4,7 +4,7 @@ theme: methods
 format: Informal presentations
 date: 2026-12-17 12:45:00 +01:00
 end: 2026-12-17 13:45:00 +01:00
-speaker: T. Bonnaire, Loan Renaud and Zacharie Waysenson
+speaker: Tony Bonnaire, Loan Renaud and Zacharie Waysenson
 affiliation:
 coffee: true
 ---
